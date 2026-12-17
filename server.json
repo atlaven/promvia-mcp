@@ -4,10 +4,10 @@
   "title": "Promvia",
   "description": "AI search visibility: where ChatGPT, Perplexity, Gemini and Google AI cite you. OAuth sign-in.",
   "version": "2.7.0",
-  "websiteUrl": "https://promvia.app/developers",
+  "websiteUrl": "https://promvia.ai/developers",
   "repository": { "url": "https://github.com/atlaven/promvia-mcp", "source": "github" },
   "icons": [
-    { "src": "https://promvia.app/logo.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    { "src": "https://promvia.ai/logo.png", "mimeType": "image/png", "sizes": ["512x512"] }
   ],
   "remotes": [
     {

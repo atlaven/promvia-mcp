@@ -7,7 +7,7 @@ Promvia's official hosted [Model Context Protocol](https://modelcontextprotocol.
 - **Endpoint:** `https://promvia.app/api/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 with PKCE. Clients discover it from the 401 (protected-resource metadata) and register themselves, so there is no API key, client ID or secret to configure. On the consent screen you choose which of your sites the connection may use and whether it may write.
 - **MCP Registry:** `app.promvia/promvia` ([server.json](server.json))
-- **Docs:** https://promvia.app/developers
+- **Docs:** https://promvia.ai/developers
 
 The hosted server's implementation is private. This repository holds its registry manifest, the client setup and the tool reference.
 
@@ -66,4 +66,4 @@ info@atlaven.com
 
 ## License
 
-The files in this repository are MIT licensed. The Promvia name and logo are trademarks of Atlaven and are not covered by the MIT license. The Promvia service is governed by its terms at https://promvia.app/terms.
+The files in this repository are MIT licensed. The Promvia name and logo are trademarks of Atlaven and are not covered by the MIT license. The Promvia service is governed by its terms at https://promvia.ai/terms.
