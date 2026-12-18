@@ -1,8 +1,8 @@
-# Promvia MCP server
+# Promvia AI MCP server
 
 [![mcptry](https://mcptry.com/badge/app.promvia/promvia)](https://mcptry.com/servers/app.promvia/promvia)
 
-Promvia's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. Promvia measures where ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI engines mention and cite a website, and which sources they cite instead. Through this server an assistant reads those results and acts on them.
+Promvia AI's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. Promvia measures where ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI engines mention and cite a website, and which sources they cite instead. Through this server an assistant reads those results and acts on them.
 
 - **Endpoint:** `https://promvia.app/api/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 with PKCE. Clients discover it from the 401 (protected-resource metadata) and register themselves, so there is no API key, client ID or secret to configure. On the consent screen you choose which of your sites the connection may use and whether it may write.

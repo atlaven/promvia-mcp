@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.promvia/promvia",
-  "title": "Promvia",
+  "title": "Promvia AI",
   "description": "AI search visibility: where ChatGPT, Perplexity, Gemini and Google AI cite you. OAuth sign-in.",
-  "version": "2.7.0",
+  "version": "2.8.3",
   "websiteUrl": "https://promvia.ai/developers",
   "repository": { "url": "https://github.com/atlaven/promvia-mcp", "source": "github" },
   "icons": [
